@@ -1,0 +1,127 @@
+/* ===== Progress Bar Styling ===== */
+
+.progress {
+    height: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #e9ecef;
+    margin-bottom: 15px;
+    direction: ltr; /* ensures left to right */
+}
+
+.progress-bar {
+    width: 0; /* start from 0 */
+    transition: width 5s ease-in-out;
+    text-align: center;
+    font-size: 10px;
+    line-height: 12px;
+    font-weight: bold;
+}
+
+/* Civil Skills */
+.progress-bar.bg-dark {
+    background-color: #000;
+}
+
+/* Safety Skills */
+.progress-bar.bg-danger {
+    background-color: #dc3545;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    transition: 0.3s;
+}
+
+
+/* ===== Certification Cards ===== */
+
+.cert-card {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.cert-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-color: #dc3545;
+}
+
+.cert-card h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.cert-card p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.cert-card span {
+    color: #dc3545;
+    font-size: 13px;
+}
+
+/* ===== DARK MODE ===== */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+    background-color: #000 !important;
+}
+
+/* Cards */
+body.dark-mode .card,
+body.dark-mode .cert-card {
+    background-color: #1e1e1e;
+    color: #fff;
+    border-color: #444;
+}
+
+/* Progress */
+body.dark-mode .progress {
+    background-color: #333;
+}
+
+/* Buttons */
+body.dark-mode .btn {
+    border-color: #fff;
+    color: #fff;
+}
+
+/* Section backgrounds */
+body.dark-mode #service,
+body.dark-mode #about,
+body.dark-mode #pro {
+    background-color: #121212;
+}
+
+/* ===== DARK MODE FIX FOR SERVICES ===== */
+
+body.dark-mode .card {
+    background-color: #1e1e1e !important; /* dark card */
+    color: #ffffff !important;
+    border: 1px solid #444 !important;
+}
+
+/* Text inside card */
+body.dark-mode .card h5,
+body.dark-mode .card p {
+    color: #ffffff !important;
+}
+
+/* Icons */
+body.dark-mode .card i {
+    color: #dc3545; /* highlight color */
+}
+
+body.dark-mode .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(220, 53, 69, 0.3);
+}
