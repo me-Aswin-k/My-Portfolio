@@ -1,3 +1,6 @@
+
+
+
 /* ===== Progress Bar Styling ===== */
 
 .progress {
@@ -125,3 +128,49 @@ body.dark-mode .card:hover {
     transform: translateY(-8px);
     box-shadow: 0 10px 25px rgba(220, 53, 69, 0.3);
 }
+
+.hero-img {
+    max-width: 90%;
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+    #profile h2 {
+        font-size: 28px;
+    }
+
+    #profile h4 {
+        font-size: 16px;
+    }
+
+    #profile p {
+        font-size: 14px;
+    }
+
+    .hero-img {
+        max-width: 80%;
+        margin: auto;
+    }
+}
+
+.hero-img {
+    width: 70% !important;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+    .hero-img {
+        width: 80% !important;
+    }
+}
+
+body {
+    padding-top: 40px;
+}
+
+#profile {
+    padding-top: 40px;
+}
+

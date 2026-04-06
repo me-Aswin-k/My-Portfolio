@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    
 
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -22,7 +23,7 @@
     <link rel="stylesheet" href="assets/css/portfolio.css">
     <!-- AOS CSS -->
     <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-
+    
 
     
     <style>
@@ -172,26 +173,36 @@
       <!-- profile section
        image,details -->
 
-       <section id="profile">
+       <section id="profile" class="mt-5">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-6 col-mg-12 col-sm-12 text-center">
-                    <h3 data-aos="fade-right" data-aos-duration="3000" >Hello I'm</h3>
-                    <h2 data-aos="fade-right" data-aos-duration="3000">ASWIN K</h2>
+            <div class="row align-items-center">
+                
+                <!-- TEXT -->
+                 <div class="col-lg-6 col-md-12 text-center text-lg-start">
+                    <h3 data-aos="fade-right">Hello I'm</h3>
+                    <h2 data-aos="fade-right">ASWIN K</h2>
                     <h4>Civil Engineer | NEBOSH IGC Certified Safety Professional</h4>
-                    <p class="mt-2"> Infrastructure Projects • GIS Analysis • Construction Safety & HSE Compliance</p>
-
-                    <button data-aos="fade-right" data-aos-duration="3000" type="button" class="btn btn-outline-danger">My Work</button>
-                    <button data-aos="fade-right" data-aos-duration="3000" type="button" class="btn btn-outline-danger" onclick="window.location.href='mailto:aswinkizhakepurayil@gmail.com?subject=Hiring%20Inquiry';"> Hire Me </button>
                     
-
-                </div>
-                <div class="col-lg-6 col-mg-12 col-sm-12">
-                    <centre><img data-aos="fade-down" data-aos-duration="3000" src="assets\image\erak.png"></centre>
+                    <p class="mt-2">
+                        Infrastructure Projects • GIS Analysis • Construction Safety & HSE Compliance
+                    </p>
+                    
+                    <div class="mt-3">
+                        <button class="btn btn-outline-danger me-2">My Work</button>
+                        <button class="btn btn-outline-danger"
+                        onclick="window.location.href='mailto:aswinkizhakepurayil@gmail.com?subject=Hiring%20Inquiry';">
+                        Hire Me
+                    </button>
                 </div>
             </div>
+            
+            <!-- IMAGE -->
+             <div class="col-lg-6 col-md-12 text-center mt-4 mt-lg-0">
+                <img src="assets/image/erak.png" class="img-fluid hero-img" data-aos="fade-down">
+            </div>
         </div>
-       </section>
+    </div>
+</section>
 
        <!-- about section -->
         <section id="about">
