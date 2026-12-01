@@ -113,6 +113,7 @@ html[data-bs-theme="dark"] .nav-float .navbar-toggler-icon { filter: invert(1); 
 .chip.c1 { top: 12%; left: -14%; --d: -1s; }
 .chip.c2 { top: 46%; right: -16%; --d: -3s; }
 .chip.c3 { bottom: 8%; left: -8%; --d: -5s; }
+.chip.c4 { top: 4%; right: -8%; --d: -2s; }
 
 /* ===== About ===== */
 #about { background: var(--bg-alt); }
@@ -184,7 +185,7 @@ footer.foot p { color: #9fb0c6; max-width: 480px; margin: 0 auto 22px; }
 /* ===== Small screens & motion ===== */
 @media (max-width: 991px) {
   section { padding: 72px 0; }
-  .chip.c1 { left: -4%; } .chip.c2 { right: -4%; } .chip.c3 { left: 0; }
+  .chip.c1 { left: -4%; } .chip.c2 { right: -4%; } .chip.c3 { left: 0; } .chip.c4 { right: -2%; }
   .about-copy { text-align: center; }
   .skill-row { text-align: left; }
   .nav-float .navbar-collapse { padding: 10px 0 6px; }
