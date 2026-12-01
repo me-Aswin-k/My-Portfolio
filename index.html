@@ -72,7 +72,11 @@
       </div>
       <div class="col-lg-7 about-copy">
         <h2 data-aos="fade-up">About me</h2>
-        <p data-aos="fade-up" data-aos-delay="100">Civil Engineering graduate and NEBOSH IGC certified Safety Professional with hands-on experience in construction supervision, environmental assessment, and infrastructure project execution. Currently working as a Project Assistant at NIT Calicut on a Government of India river basin management project. Experienced in site coordination, surveying, GIS-based spatial analysis, and technical documentation. Skilled in hazard identification, risk assessment, permit-to-work systems, and safety compliance in construction environments. Passionate about integrating engineering expertise with safety principles to deliver efficient and risk-free infrastructure solutions.</p>
+                <p data-aos="fade-up" data-aos-delay="100">Civil Engineering graduate and NEBOSH IGC certified professional with hands-on experience in construction supervision, site coordination, and infrastructure project execution. Currently a Project Assistant at NIT Calicut, supporting a Government of India river basin project through field inspections and technical documentation. Proficient in Total Station and Theodolite surveying, AutoCAD drawings, and quantity estimation.</p>
+        <p data-aos="fade-up" data-aos-delay="150">Skilled in hazard identification, risk assessment, permit-to-work systems, and safety compliance in construction environments. Committed to combining technical precision with safe practices to deliver efficient, risk-free infrastructure.</p>
+        <div class="about-tags" data-aos="fade-up" data-aos-delay="200">
+          <span>NEBOSH IGC</span><span>Civil Engineering</span><span>AutoCAD</span><span>Total Station Surveying</span>
+        </div>
         <div id="skills"></div>
         <div class="mt-4 text-center text-lg-start">
           <a href="assets/image/Aswin_K_Resume.pdf" download class="btn-brand me-2">Download CV</a>
@@ -117,11 +121,12 @@
   <div class="container">
     <div class="sec-head" data-aos="fade-up"><h2>Certifications</h2></div>
     <div class="row g-4 justify-content-center">
-      <div class="col-lg-4 col-md-6" data-aos="fade-up"><div class="card-float cert"><i class="fa-solid fa-shield-halved"></i><h5>NEBOSH IGC</h5><p>Occupational Health & Safety</p><span>2026</span></div></div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up"><div class="card-float cert"><i class="fa-solid fa-shield-halved"></i><h5>NEBOSH IGC</h5><p>Occupational Health & Safety</p><span>The National Examination Board, UK</span></div></div>
       <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100"><div class="card-float cert"><i class="fa-solid fa-compass-drafting"></i><h5>Civil CAD</h5><p>Autodesk AutoCAD</p><span>Certified</span></div></div>
       <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200"><div class="card-float cert"><i class="fa-solid fa-diagram-project"></i><h5>Project Management</h5><p>Coursera</p><span>Completed</span></div></div>
       <div class="col-lg-4 col-md-6" data-aos="fade-up"><div class="card-float cert"><i class="fa-solid fa-earth-asia"></i><h5>ArcGIS Training</h5><p>LinkedIn Learning</p><span>Completed</span></div></div>
       <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100"><div class="card-float cert"><i class="fa-brands fa-python"></i><h5>Python Django</h5><p>Luminar Technolab</p><span>Full Stack</span></div></div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200"><div class="card-float cert"><i class="fa-solid fa-robot"></i><h5>ChatGPT & AI Tools Workshop</h5><p>Skill Nation</p><span>Workshop</span></div></div>
     </div>
   </div>
 </section>
@@ -184,13 +189,32 @@
   AOS.init({ once: true, duration: 800, easing: 'ease-out-cubic' });
 
   // Skills
+    // Skills: [name, bar width %, level label]
   const groups = {
-    "Engineering": [["AutoCAD",75],["Site Supervision",75],["ArcGIS",70],["Estimate Preparation",65],["Python Programming",65]],
-    "Safety": [["HSE Management (NEBOSH)",85],["Hazard Identification & Risk Assessment",80],["Permit to Work System",75],["Toolbox Talk & Safety Inspection",75]]
+    "Engineering": [
+      ["Civil Engineering Principles", 80, "Advanced"],
+      ["Surveying (Total Station)", 80, "Advanced"],
+      ["AutoCAD", 75, "Proficient"],
+      ["Site Supervision", 75, "Proficient"],
+      ["Field Inspections", 75, "Proficient"],
+      ["Technical Documentation", 75, "Proficient"],
+      ["Quantity Estimation", 70, "Proficient"]
+    ],
+    "Safety": [
+      ["HSE Management (NEBOSH)", 85, "Advanced"],
+      ["Hazard Identification & Risk Assessment", 80, "Advanced"],
+      ["Permit to Work System", 75, "Proficient"],
+      ["Toolbox Talk & Safety Inspection", 75, "Proficient"]
+    ],
+    "Digital Tools": [
+      ["MS Excel / MS Office", 75, "Proficient"],
+      ["Python Programming", 65, "Intermediate"],
+      ["AI Tools", 75, "Proficient"]
+    ]
   };
   document.getElementById("skills").innerHTML = Object.entries(groups).map(([name, list]) =>
-    `<div class="skill-group"><h3>${name}</h3>` + list.map(([s, v]) =>
-      `<div class="skill-row"><span>${s}</span><span>${v}%</span></div>
+    `<div class="skill-group"><h3>${name}</h3>` + list.map(([s, v, l]) =>
+      `<div class="skill-row"><span>${s}</span><span>${l}</span></div>
        <div class="progress"><div class="progress-bar" data-width="${v}%"></div></div>`).join("") + `</div>`
   ).join("");
 
